@@ -1260,3 +1260,18 @@ footer {
   background-position: center;
   pointer-events: none;
 }
+
+/* ===== NOWE: Optymalizacje dla animacji paralaksy ===== */
+.godlo-top {
+  will-change: transform;
+  transition: transform 0.05s linear;
+}
+
+.holo-back {
+  will-change: background-position, opacity;
+}
+
+/* Wyłącz transition gdy JS steruje animacją */
+.holo-active .holo-back {
+  transition: none;
+}
